@@ -1,0 +1,18 @@
+# Streamlit secrets (절대 커밋하지 마세요)
+.streamlit/secrets.toml
+
+# 실제 운영 데이터 (로컬에만 두세요)
+data/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 편집기/OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
